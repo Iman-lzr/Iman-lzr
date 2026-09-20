@@ -54,12 +54,8 @@
 
 
 
-### 📅 Contribution Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Iman-lzr&theme=tokyo-night"/>
-</p>
 
----
+
 
 <p align="center">
   ⚡ Logic first. Everything else follows.
