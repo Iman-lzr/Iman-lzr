@@ -31,7 +31,7 @@
 
 ### 🔗 Connect with me
 <p align="center">
-<a href="https://linkedin.com/in/iman-laazraoui-b85647281">
+<a href="www.linkedin.com/in/imane-laazroui-24b2223a4">
   <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
 </a>&nbsp;
 <a href="https://github.com/Iman-lzr">
