@@ -5,10 +5,6 @@
   Hi 👋
 </h1>
 
-<h3 align="center" style="font-size:18px; color:#dddddd;">
-  I don’t follow paths, I learn how to build them 
-</h3>
-<br>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif" width="800" style="max-width:100%;"/>
