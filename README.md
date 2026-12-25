@@ -2,7 +2,7 @@
   background: linear-gradient(90deg,#ffffff,#00ffff);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;">
-  Hi 👋
+
 </h1>
 
 
